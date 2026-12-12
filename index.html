@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>PES tournament — Competitive eFootball Esports Platform</title>
+    <meta
+      name="description"
+      content="PES tournament is a competitive eFootball Mobile & Esports tournament platform featuring 1v1, 2v2, live brackets, verified payouts, and global rankings."
+    />
+    <meta property="og:title" content="PES tournament — Competitive eFootball Esports Platform" />
+    <meta
+      property="og:description"
+      content="Compete in organized eFootball tournaments, track live match brackets, and climb the official PES tournament leaderboard."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      id="dynamic-favicon"
+      rel="icon"
+      type="image/png"
+      href="/assets/aistudio/WhatsApp_Image_2026-11-09_at_7.00.47_PM_inspyrenet_bf162771.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('pes_theme_preference') || 'dark';
+          var isDark =
+            pref === 'dark' ||
+            (pref === 'system' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var root = document.documentElement;
+          if (isDark) {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F2F5FA] text-slate-900 dark:bg-[#060913] dark:text-white antialiased selection:bg-[#8B5CF6]/30 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
